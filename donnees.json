@@ -1,0 +1,27 @@
+{
+  "salles": [
+    { "code": "A100", "nom": "Amphithéâtre 100", "capacite": 250, "type": "amphi", "projecteur": 1 },
+    { "code": "TP1", "nom": "Salle de TP 1", "capacite": 40, "type": "TP", "projecteur": 0 },
+    { "code": "TP2", "nom": "Salle de TP 2", "capacite": 40, "type": "TP", "projecteur": 0 },
+    { "code": "R1", "nom": "Salle de réunion", "capacite": 15, "type": "réunion", "projecteur": 1 }
+  ],
+  "equipements": [
+    { "code": "VP1", "designation": "Vidéoprojecteur 1", "etat": "bon" },
+    { "code": "VP2", "designation": "Vidéoprojecteur 2", "etat": "bon" },
+    { "code": "VP3", "designation": "Vidéoprojecteur 3", "etat": "hors service" },
+    { "code": "MIC1", "designation": "Micro sans fil", "etat": "bon" }
+  ],
+  "utilisateurs": [
+    { "id": 1, "nom": "Pr. NKOULOU", "role": "enseignant" },
+    { "id": 2, "nom": "Pr. MOUKOKO", "role": "enseignant" },
+    { "id": 3, "nom": "MBALLA Diane", "role": "délégué" },
+    { "id": 4, "nom": "ATANGANA Brice", "role": "délégué" },
+    { "id": 5, "nom": "Dr ONDONGO", "role": "responsable" }
+  ],
+  "reservations": [
+    { "salle": "TP1", "utilisateur": 1, "date": "2026-12-21", "debut": "08:00", "fin": "10:00", "motif": "TP PWA – LPGL3", "participants": 30, "statut": "validé", "equipements": ["VP1"] },
+    { "salle": "A100", "utilisateur": 5, "date": "2026-12-22", "debut": "10:00", "fin": "12:00", "motif": "Conférence de département", "participants": 120, "statut": "validé", "equipements": ["VP2", "MIC1"] },
+    { "salle": "R1", "utilisateur": 2, "date": "2026-12-23", "debut": "14:00", "fin": "16:00", "motif": "Réunion pédagogique", "participants": 10, "statut": "demandé", "equipements": [] },
+    { "salle": "TP2", "utilisateur": 3, "date": "2026-12-24", "debut": "08:00", "fin": "10:00", "motif": "Séance de révision", "participants": 25, "statut": "demandé", "equipements": [] }
+  ]
+}
